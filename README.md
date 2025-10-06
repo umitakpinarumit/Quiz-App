@@ -1,3 +1,37 @@
+# QuizApp
+
+Next.js (App Router) + TypeScript + Tailwind v4 tabanlı basit Quiz uygulaması.
+
+## Özellikler
+- Zorluk seçimi (easy/medium/hard)
+- 10 soru, her soru 4 seçenek, 30 sn sayaç
+- Süre dolunca otomatik boş geçiş
+- Skor ekranı ve yeniden başlat
+- SessionStorage ile `difficulty` ve `score` saklama
+
+## Geliştirme
+```bash
+npm i
+npm run dev
+# http://localhost:3000
+```
+
+## Test
+```bash
+set VITEST=1
+npm run test:run
+```
+
+## API
+- `GET /api/questions?difficulty=easy|medium|hard`
+
+## Yapı
+- `src/app/introduce`: Zorluk/kategori seçimi ve başlatma
+- `src/app/quiz`: Soru akışı, sayaç ve cevaplama
+- `src/app/result`: Skor gösterimi ve yeniden başlat
+- `src/lib/questions.ts`: Soru üretim mantığı
+- `src/types/quiz.ts`: Tip tanımları
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started

@@ -1,5 +1,7 @@
-const config = {
-  plugins: ["@tailwindcss/postcss"],
-};
+const isTest = !!process.env.VITEST;
 
-export default config;
+export default {
+	plugins: isTest ? {} : {
+		"@tailwindcss/postcss": {},
+	},
+};
